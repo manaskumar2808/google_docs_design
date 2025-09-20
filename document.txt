@@ -1,0 +1,3 @@
+[string] This is a string
+[image] https://cdn.abc.com/cat.jpg
+[image] https://cdn.abc.com/dog.png
